@@ -1,0 +1,5 @@
+The directory `src` contains the code necessary to produce the data and plots of the simulations. Run `python src/main.py everything` to run all test-cases. A single test-case can be run via `python src/main.py <testcase>`. The names of the testcases are as in the paper. To suppress displaying the plots, use the option `--no-display`. Usage of Napari for 3D visualization can be disabled with `--no-napari`. Even on a GPU, the generation of all the SSDs will take a long time. They are always cached.
+
+The [ANHIR](https://anhir.grand-challenge.org/Data/) dataset is expected to be placed at `data/ANHIR` and the [DynamicScenes](https://web.archive.org/web/20221001083054/https://www-users.cse.umn.edu/~jsyoon/dynamic_synth/) dataset at `data/DynamicScenes`. ANHIR images are large, thus PIL will give a `DecompressionBombWarning`, which is however harmless.
+
+The code for the quantum circuit is contained in `quantum_circuit`. The circuit is constructed using Pennylane. The file `qssd_plane.py` produces the plot in the paper.
